@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Software Engineer Portfolio</title>
+    <meta name="description" content="Personal portfolio of a software engineer: projects, skills, education, and contact." />
+    <meta property="og:title" content="Software Engineer Portfolio" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="Projects, skills, and resume." />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- React via CDN (no build required) -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <!-- Babel to enable JSX in browser for local development -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <!-- GSAP for animations -->
+    <script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+  </head>
+  <body>
+    <noscript>Please enable JavaScript to view this website.</noscript>
+    <div id="root"></div>
+
+    <!-- Data first, then app. Keep separate files as requested. -->
+    <script src="data.js"></script>
+    <script type="text/babel" data-presets="react" src="app.jsx"></script>
+  </body>
+</html>
